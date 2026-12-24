@@ -1,8 +1,6 @@
 # CTF Writeups
 
-Coleção de **39 writeups** concluídos, revisados (ortografia, gramática e formatação) e exportados do Notion, separados por plataforma/laboratório.
-
-> **Aviso de segurança:** flags, chaves privadas de laboratório e tokens pessoais de API foram mascarados/omitidos (`<FLAG_REDACTED>`, `<PRIVATE_KEY_REDACTED>`, `<WPSCAN_API_TOKEN_REDACTED>`). As capturas de tela internas do Notion foram substituídas por notas de placeholder.
+Coleção de **39 writeups**, separados por plataforma/laboratório.
 
 ---
 
