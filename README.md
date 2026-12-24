@@ -6,7 +6,18 @@ Coleção de **39 writeups** concluídos, revisados (ortografia, gramática e fo
 
 ---
 
-## Try Hack Me (13)
+## Índice
+
+- [TryHackMe](#tryhackme) (13)
+- [Hack The Box](#hack-the-box) (1)
+- [Laboratório da Sec4Us](#laboratório-da-sec4us) (25)
+  - [Hacking Nível Fácil](#hacking-nível-fácil)
+  - [Hacking Nível Médio](#hacking-nível-médio)
+  - [WEB Hacking](#web-hacking)
+
+---
+
+## TryHackMe
 
 | Writeup | Data |
 | --- | --- |
@@ -24,38 +35,50 @@ Coleção de **39 writeups** concluídos, revisados (ortografia, gramática e fo
 | [RootMe](Try%20Hack%20Me/rootme.md) | 2026-11-05 *(log)* |
 | [Overpass](Try%20Hack%20Me/overpass.md) | 2026-11-05 *(log)* |
 
-## Hack The Box (1)
+## Hack The Box
 
 | Writeup | Data |
 | --- | --- |
 | [Principal](Hack%20The%20Box/principal.md) | 2026-09-06 *(log)* |
 
-## Laboratorio da Sec4Us (25)
+## Laboratório da Sec4Us
+
+### Hacking Nível Fácil
+
+| Writeup | Data |
+| --- | --- |
+| [Maq143 - Servidor SSH 64bits](Laboratorio%20da%20Sec4Us/nivel-facil/maq143-servidor-ssh-64bits.md) | 2026-01-06 *(log)* |
+| [Maq101 - Metasploitable](Laboratorio%20da%20Sec4Us/nivel-facil/maq101-metasploitable.md) | 2026-01-07 *(log)* |
+| [Maq103 - XP é Fácil](Laboratorio%20da%20Sec4Us/nivel-facil/maq103-xp-e-facil.md) | 2026-01-07 *(log)* |
+| [Maq104 - Insista e Persista neste XP](Laboratorio%20da%20Sec4Us/nivel-facil/maq104-insista-e-persista-neste-xp.md) | 2026-01-07 *(log)* |
+| [Maq105 - Preste muita atenção que será fácil](Laboratorio%20da%20Sec4Us/nivel-facil/maq105-preste-muita-atencao-que-sera-facil.md) | 2026-01-07 *(log)* |
+| [Maq179 - Active Directory](Laboratorio%20da%20Sec4Us/nivel-facil/maq179-active-directory.md) | 2026-01-21 *(log)* |
+| [Maq174 - Windows 10](Laboratorio%20da%20Sec4Us/nivel-facil/maq174-windows-10.md) | 2026-01-22 *(log)* |
+| [Maq106 - Servidor IRC](Laboratorio%20da%20Sec4Us/nivel-facil/maq106-servidor-irc.md) | 2026-01-22 *(log)* |
+| [Maq100 - Servidor DNS](Laboratorio%20da%20Sec4Us/nivel-facil/maq100-servidor-dns.md) | 2026-01-24 *(últ. ed.)* |
+| [Maq110 - Servidor de Arquivos](Laboratorio%20da%20Sec4Us/nivel-facil/maq110-servidor-de-arquivos.md) | 2026-01-24 *(log)* |
+| [Maq114 - Windows Server 2008](Laboratorio%20da%20Sec4Us/nivel-facil/maq114-windows-server-2008.md) | 2026-01-24 *(log)* |
+| [Maq128 - Servidor FTP](Laboratorio%20da%20Sec4Us/nivel-facil/maq128-servidor-ftp.md) | 2026-02-05 *(log)* |
+| [Maq144 - Anonymous](Laboratorio%20da%20Sec4Us/nivel-facil/maq144-anonymous.md) | 2026-02-06 *(log/últ. ed.)* |
+| [Maq131 - Servidor de Arquivos 2](Laboratorio%20da%20Sec4Us/nivel-facil/maq131-servidor-de-arquivos-2.md) | 2026-02-11 *(log)* |
+| [Maq141 - FTP e IRC Server](Laboratorio%20da%20Sec4Us/nivel-facil/maq141-ftp-e-irc-server.md) | 2026-02-11 *(últ. ed.)* |
+| [Maq142 - Servidor Microsoft 32bits](Laboratorio%20da%20Sec4Us/nivel-facil/maq142-servidor-microsoft-32bits.md) | 2026-02-18 *(log)* |
+| [Maq147 - Windows Server fraquinho fraquinho](Laboratorio%20da%20Sec4Us/nivel-facil/maq147-windows-server-fraquinho-fraquinho.md) | 2026-02-18 *(log)* |
+| [Maq159 - Vulnix](Laboratorio%20da%20Sec4Us/nivel-facil/maq159-vulnix.md) | 2026-02-18 *(últ. ed.)* |
+
+### Hacking Nível Médio
+
+| Writeup | Data |
+| --- | --- |
+| [Maq120 - Transferência de Arquivo FTP](Laboratorio%20da%20Sec4Us/nivel-medio/maq120-transferencia-de-arquivo-ftp.md) | 2026-02-09 *(log)* |
+
+### WEB Hacking
 
 | Writeup | Categoria | Data |
 | --- | --- | --- |
-| [Maq143 - Servidor SSH 64bits](Laboratorio%20da%20Sec4Us/nivel-facil/maq143-servidor-ssh-64bits.md) | Hacking Nível Fácil | 2026-01-06 *(log)* |
-| [Maq101 - Metasploitable](Laboratorio%20da%20Sec4Us/nivel-facil/maq101-metasploitable.md) | Hacking Nível Fácil | 2026-01-07 *(log)* |
-| [Maq103 - XP é Fácil](Laboratorio%20da%20Sec4Us/nivel-facil/maq103-xp-e-facil.md) | Hacking Nível Fácil | 2026-01-07 *(log)* |
-| [Maq104 - Insista e Persista neste XP](Laboratorio%20da%20Sec4Us/nivel-facil/maq104-insista-e-persista-neste-xp.md) | Hacking Nível Fácil | 2026-01-07 *(log)* |
-| [Maq105 - Preste muita atenção que será fácil](Laboratorio%20da%20Sec4Us/nivel-facil/maq105-preste-muita-atencao-que-sera-facil.md) | Hacking Nível Fácil | 2026-01-07 *(log)* |
-| [Maq179 - Active Directory](Laboratorio%20da%20Sec4Us/nivel-facil/maq179-active-directory.md) | Hacking Nível Fácil | 2026-01-21 *(log)* |
-| [Maq174 - Windows 10](Laboratorio%20da%20Sec4Us/nivel-facil/maq174-windows-10.md) | Hacking Nível Fácil | 2026-01-22 *(log)* |
-| [Maq106 - Servidor IRC](Laboratorio%20da%20Sec4Us/nivel-facil/maq106-servidor-irc.md) | Hacking Nível Fácil | 2026-01-22 *(log)* |
-| [Maq100 - Servidor DNS](Laboratorio%20da%20Sec4Us/nivel-facil/maq100-servidor-dns.md) | Hacking Nível Fácil | 2026-01-24 *(últ. ed.)* |
-| [Maq110 - Servidor de Arquivos](Laboratorio%20da%20Sec4Us/nivel-facil/maq110-servidor-de-arquivos.md) | Hacking Nível Fácil | 2026-01-24 *(log)* |
-| [Maq114 - Windows Server 2008](Laboratorio%20da%20Sec4Us/nivel-facil/maq114-windows-server-2008.md) | Hacking Nível Fácil | 2026-01-24 *(log)* |
-| [Maq128 - Servidor FTP](Laboratorio%20da%20Sec4Us/nivel-facil/maq128-servidor-ftp.md) | Hacking Nível Fácil | 2026-02-05 *(log)* |
-| [Maq144 - Anonymous](Laboratorio%20da%20Sec4Us/nivel-facil/maq144-anonymous.md) | Hacking Nível Fácil | 2026-02-06 *(log/últ. ed.)* |
-| [Maq120 - Transferência de Arquivo FTP](Laboratorio%20da%20Sec4Us/nivel-medio/maq120-transferencia-de-arquivo-ftp.md) | Hacking Nível Médio | 2026-02-09 *(log)* |
 | [Maq102 - Servidor de Publicações de Matéria em Latim](Laboratorio%20da%20Sec4Us/web-sql-injection/maq102-servidor-de-publicacoes-de-materia-em-latim.md) | WEB - SQL Injection | 2026-02-10 *(log)* |
 | [Maq108 - Servidor de Comandos Básicos](Laboratorio%20da%20Sec4Us/web-nivel-medio/maq108-servidor-de-comandos-basicos.md) | WEB Hacking Nível Médio | 2026-02-10 *(log)* |
 | [Maq113 - Cavucar aos 80km](Laboratorio%20da%20Sec4Us/web-lfi-rfi/maq113-cavucar-aos-80km.md) | WEB - LFI / RFI | 2026-02-10 *(últ. ed.)* |
 | [Maq119 - Gato Tom](Laboratorio%20da%20Sec4Us/web-nivel-facil/maq119-gato-tom.md) | WEB Hacking Nível Fácil | 2026-02-10 *(log)* |
 | [Maq137 - Servidor Web Jakarta](Laboratorio%20da%20Sec4Us/web-nivel-facil/maq137-servidor-web-jakarta.md) | WEB Hacking Nível Fácil | 2026-02-10 *(últ. ed.)* |
-| [Maq131 - Servidor de Arquivos 2](Laboratorio%20da%20Sec4Us/nivel-facil/maq131-servidor-de-arquivos-2.md) | Hacking Nível Fácil | 2026-02-11 *(log)* |
-| [Maq141 - FTP e IRC Server](Laboratorio%20da%20Sec4Us/nivel-facil/maq141-ftp-e-irc-server.md) | Hacking Nível Fácil | 2026-02-11 *(últ. ed.)* |
-| [Maq142 - Servidor Microsoft 32bits](Laboratorio%20da%20Sec4Us/nivel-facil/maq142-servidor-microsoft-32bits.md) | Hacking Nível Fácil | 2026-02-18 *(log)* |
-| [Maq147 - Windows Server fraquinho fraquinho](Laboratorio%20da%20Sec4Us/nivel-facil/maq147-windows-server-fraquinho-fraquinho.md) | Hacking Nível Fácil | 2026-02-18 *(log)* |
-| [Maq159 - Vulnix](Laboratorio%20da%20Sec4Us/nivel-facil/maq159-vulnix.md) | Hacking Nível Fácil | 2026-02-18 *(últ. ed.)* |
 | [Maq165 - Webconsole](Laboratorio%20da%20Sec4Us/web-nivel-facil/maq165-webconsole.md) | WEB Hacking Nível Fácil | 2026-03-18 *(log)* |
